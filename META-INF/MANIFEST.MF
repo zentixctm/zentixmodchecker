@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: dev.zentix.checker.ZentixModChecker 
+Created-By: 17.0.11 (Eclipse Adoptium)
+
